@@ -1,0 +1,15 @@
+Enter number of samples:
+7
+
+Enter sample points (x y):
+
+0 0
+0.5 0
+0 2
+2 2
+2.5 8
+6 3
+7 3
+
+Enter number of clusters K:
+2

@@ -1,0 +1,11 @@
+Enter number of sample points:
+8
+
+Enter sample points:
+0 1 1 2 3 5 8 9
+
+Enter base of triangular window:
+4
+
+Enter point x for density estimation:
+2

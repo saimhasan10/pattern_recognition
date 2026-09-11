@@ -33,7 +33,7 @@ prior_a = 0.5
 prior_b = 0.5
 
 # New student's mark
-x = 20
+x = 10
 
 
 # Function to calculate mean
